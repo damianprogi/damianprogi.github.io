@@ -9,3 +9,5 @@ Disallow:
 
 User-agent: Googlebot
 Disallow:
+
+Sitemap: https://damianprogi.github.io/celuventas/sitemap.xml
